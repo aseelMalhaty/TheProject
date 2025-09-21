@@ -1,0 +1,146 @@
+body {
+  background-color: rgb(42, 41, 41);
+  font-family: "Tajawal", sans-serif;
+  background: linear-gradient(135deg, #111, #222, #000);
+}
+  
+.navbar {
+  background-color: rgb(31, 30, 30);
+  box-shadow: 0 0 20px rgba(255,0,0,0.7);
+}
+.nav-item:hover{
+    background-color: rgb(63, 62, 62);
+    border-radius: 20px;
+}
+#loginbutton{
+    background-color: rgb(42, 41, 41) !important;
+    border-radius: 10px;
+    margin-left: 0;
+    background-color: rgb(63, 62, 62) !important;
+    transition: transform 0.2s ease-in-out;
+}
+#loginbutton:hover{
+      transform: scale(1.15);
+}
+.page-title {
+    color: white;
+    font-weight: bold;
+}
+.fs-5{
+  color: white;
+}
+
+
+.contact-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+
+.contact-form {
+  width: 100%;
+  max-width: 600px;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  border-style: solid;
+  border-color:black;
+  border-width: 5px;
+  box-shadow: 0 0 20px rgba(255,0,0,0.7);
+}
+
+.contact-form h2 {
+  margin-bottom: 15px;
+  color: #333;
+  text-align: center;
+}
+
+.contact-form form input,
+.contact-form form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.contact-form form button {
+  display: block;
+  margin: 0 auto;
+  padding: 10px 20px;
+  background-color: rgb(63, 62, 62) !important;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form form button:hover {
+  background: #cc5200;
+}
+
+
+.contact-info {
+  width: 100%;
+  text-align: center;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  border-style: solid;
+  border-color:black;
+  border-width: 5px;
+  box-shadow: 0 0 20px rgba(255,0,0,0.7);
+  margin-top: 20px;
+  animation: bounce 2s infinite;
+}
+
+.contact-info h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #555;
+  font-size: 16px;
+}
+
+
+.contact-info i {
+  font-size: 18px;
+  color:#333;
+}
+
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+.contact-info:hover {
+  animation-play-state: paused;
+}
+
+@media screen and (max-width:650px){
+  .contact-info {
+    animation-play-state: paused;
+  }
+}
+
+
+ 
+
+  
